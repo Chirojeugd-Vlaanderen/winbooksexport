@@ -384,7 +384,6 @@ class CRM_Financial_BAO_ExportFormat_Winbooks extends CRM_Financial_BAO_ExportFo
       curl_setopt($ch, CURLOPT_INFILE, $fp);
       curl_setopt($ch, CURLOPT_INFILESIZE, filesize($file));
       curl_exec($ch);
-      curl_close($ch);
     }
   }
 
